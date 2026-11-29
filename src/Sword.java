@@ -8,7 +8,9 @@ public class Sword {
     }
 
     public void levelUp(){
-        this.level++;
+        if(this.level < 80){
+            this.level++;
+        }
     }
 
     public double dmg(){

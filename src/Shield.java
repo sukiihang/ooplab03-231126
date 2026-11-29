@@ -8,7 +8,9 @@ public class Shield {
     }
 
     public void levelUp(){
-        this.level++;
+        if(this.level < 80){
+            this.level++;
+        }
     }
 
     public double def(){
